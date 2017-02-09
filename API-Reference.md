@@ -1,4 +1,4 @@
-* Account
+* [[/account|api-account]]
 * Attestation
 * BlockChoice
 * BulletinBoard
