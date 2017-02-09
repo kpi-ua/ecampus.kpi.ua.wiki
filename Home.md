@@ -8,7 +8,11 @@ Welcome to **campus** project wiki!
 | Production API endpoint: | https://api.campus.kpi.ua                   |
 | Staging API endpoint:    | https://api-campus-kpi-ua.azurewebsites.net |
 
-## Reference
+## Technology stack
+
+_TODO: Describe it later_
+
+## API Reference
 * [[/account|api-account]]
 * [[/attestation|api-attestation]]
 * [[/blockChoice|api-blockChoice]]
