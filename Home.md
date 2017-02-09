@@ -8,9 +8,8 @@ Welcome to **campus** project wiki!
 | Production API endpoint: | https://api.campus.kpi.ua                   |
 | Staging API endpoint:    | https://api-campus-kpi-ua.azurewebsites.net |
 
-## Technology stack
-
-_TODO: Describe it later_
+## Technology Stack
+Our technology stack described [[here|Technology-stack]].
 
 ## Code Style Guide
 Please read our [[Code Style Guide|Code-Style-Guide]] before you will start write your code.
