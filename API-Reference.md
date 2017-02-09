@@ -1,3 +1,11 @@
+# General information
+
+| Description              | URL                                         |
+|--------------------------|---------------------------------------------|
+| Production API endpoint: | https://api.campus.kpi.ua                   |
+| Staging API endpoint:    | https://api-campus-kpi-ua.azurewebsites.net |
+
+## Reference
 * [[/account|api-account]]
 * [[/attestation|api-attestation]]
 * [[/blockChoice|api-blockChoice]]
