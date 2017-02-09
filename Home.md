@@ -12,6 +12,9 @@ Welcome to **campus** project wiki!
 
 _TODO: Describe it later_
 
+## Code Style Guide
+Please read our [[Code Style Guide|Code-Style-Guide]] before you will start write your code.
+
 ## API Reference
 * [[/account|api-account]]
 * [[/attestation|api-attestation]]
