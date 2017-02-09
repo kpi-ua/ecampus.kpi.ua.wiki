@@ -1,1 +1,0 @@
-![](https://ci6.googleusercontent.com/proxy/gnXSLYJ6_JpX_cbKmdGMxx6IQQZUoSxnVeyniQ3uH31QY4VHH90dfgjOUSuAx4Kojs73mPU7_99VimaQiUb2YMfyHIlOrihGn7Y1pt4LWtrh2sPF0r-GOJoxIk4-UfyZMcWwQtA=s0-d-e1-ft#https://habrastorage.org/files/b7c/6dc/2ea/b7c6dc2eafc04917a955483321bb3e25.png)
