@@ -32,3 +32,7 @@ Please read our [[Code Style Guide|Code-Style-Guide]] before you will start writ
 * [[/subdivision|api-subdivision]]
 * [[/system|api-system]]
 * [[/vote|api-vote]]
+
+-------
+
+![Igor Sikorsky Kyiv Polytechnic Institute](https://habrastorage.org/files/b7c/6dc/2ea/b7c6dc2eafc04917a955483321bb3e25.png)
