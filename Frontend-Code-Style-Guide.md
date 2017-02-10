@@ -1,1 +1,1 @@
-_TODO: describe it_
+Please read this [article](https://github.com/johnpapa/angular-styleguide/tree/master/a1)
