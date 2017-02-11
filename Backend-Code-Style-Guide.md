@@ -42,8 +42,8 @@ string name;
 // Avoid
 int iCounter;
 string strName;
-Why: consistent with the Microsoft's .NET Framework and Visual Studio IDE makes determining types very easy (via tooltips). In general you want to avoid type indicators in any identifier.
 ```
+Why: consistent with the Microsoft's .NET Framework and Visual Studio IDE makes determining types very easy (via tooltips). In general you want to avoid type indicators in any identifier.
 
 ### do not use Screaming Caps for constants or readonly variables
 ```cs
@@ -52,8 +52,9 @@ public static const string ShippingType = "DropShip";
  
 // Avoid
 public static const string SHIPPINGTYPE = "DropShip";
-Why: consistent with the Microsoft's .NET Framework. Caps grap too much attention.
 ```
+
+Why: consistent with the Microsoft's .NET Framework. Caps grap too much attention.
 
 ### avoid using Abbreviations. Exceptions: abbreviations commonly used as names, such as Id, Xml, Ftp, Uri
 ```cs
@@ -282,3 +283,7 @@ public enum Coin
 }
 ```
 Why: consistent with the Microsoft's .NET Framework and consistent with prior rule of no type indicators in identifiers.
+
+
+***
+Based on [dotfactory C# Coding Standards and Naming Conventions](http://www.dofactory.com/reference/csharp-coding-standards).
