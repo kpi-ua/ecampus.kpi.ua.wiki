@@ -58,12 +58,13 @@
 
 * Rnp/{userAccountId}/RNPRows/{chosenSubdivisionId}/{chosenSubdivisionMark}/{rnpId}
 
-` [{
-  "cycleName": string,
-  "rnpRows": Array [
-     {
-      "rnp": Object
-      {
+` [{  
+  "cycleName": string,  
+  "rnpRows": Array<Object*> [ ]
+},...] `  
+`Object* :
+  {
+      "rnp": Object {
         "name": string,
         "id": number
       },
@@ -74,9 +75,6 @@
       "countLaboratory": number,
       "independentStudentWork": number,
       "cycleName": string
-       },
-     ...
-   ]
-},...] `
+       } `
 
 ***
