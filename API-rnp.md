@@ -1,4 +1,3 @@
-API rnp
 * Rnp/{userAccountId}/Subdivision/{studyYearId}
 
 ` [
@@ -8,6 +7,8 @@ API rnp
   "id": number  
  },...] `
 
+***
+
 * Rnp/{userAccountId}/Okr/{studyYearId}/{chosenSubdivisionId}/{chosenSubdivisionMark}  
 
 ` [
@@ -15,6 +16,8 @@ API rnp
    "name": string,  
    "id": number  
   },...] `
+
+***
 
 * Rnp/{userAccountId}/Specialization/{studyYearId}/{chosenSubdivisionId}/{chosenSubdivisionMark}/{okrId}
 
@@ -24,3 +27,56 @@ API rnp
   "id": number  
 },...] `
 
+***
+
+* Rnp/{userAccountId}/StudyForm/{studyYearId}/{chosenSubdivisionId}/{chosenSubdivisionMark}/{specializationId}
+
+` [{
+  "name": string,
+  "id": number
+},..] `
+
+***
+
+* Rnp/{userAccountId}/XMLCode/{studyYearId}/{chosenSubdivisionId}/{chosenSubdivisionMark}/{specializationId}/{studyFormId}
+
+` [{
+  "name": string,
+  "id": number
+},...] `
+
+***
+
+* Rnp/{userAccountId}/StudyGroup/{chosenSubdivisionId}/{chosenSubdivisionMark}/{rnpId}
+
+` [{
+  "name": string,
+  "id": number
+},...] `
+
+***
+
+* Rnp/{userAccountId}/RNPRows/{chosenSubdivisionId}/{chosenSubdivisionMark}/{rnpId}
+
+` [{
+  "cycleName": string,
+  "rnpRows": Array [
+     {
+      "rnp": Object
+      {
+        "name": string,
+        "id": number
+      },
+      "subdivisionName": string,
+      "credits": number,
+      "countLecture": number,
+      "countPractice": number,
+      "countLaboratory": number,
+      "independentStudentWork": number,
+      "cycleName": string
+       },
+     ...
+   ]
+},...] `
+
+***
