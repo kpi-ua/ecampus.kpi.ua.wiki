@@ -1,1 +1,11 @@
-* API attestation
+* Attestation/{studyYearId}/{semester}/controlDiscipline
+* Attestation/{studyYearId}/{semester}/controlDiscipline/lecturer
+* Attestation/{groupId}/studentsname
+* Attestation/{studyYearId}/{semester}/result/{studyGroupId}
+* Attestation/studyYear
+* Attestation
+* Attestation/responsible
+* Attestation/{studyYearId}/student/{studentId}
+* Attestation/period
+* Attestation/group/{rtStudyGroupId}/period/{cAttestationPeriodId}/result
+* Attestation/student/{sPersonalityId}/period/{cAttestationPeriodId}/result
