@@ -1,1 +1,16 @@
-API directory
+* Directory/GetFaculties
+* Directory/GetFaculty
+* Directory/GetCathedra
+* Directory/GetSpeciality
+* Directory/GetDiscipline
+* Directory/GetCreditModule
+* Directory/GetKind
+* Directory/GetCurriculum
+* Directory/GetCurriculumLocalizations
+* Directory/GetCurriculumLocalization
+* Directory/GetAuthors
+* Directory/GetAuthor
+* Directory/GetAuthorPublications
+* Directory/GetGenericKinds
+* Directory/GetGenericCurriculumList
+* Directory/SynchronizeLanguageRecords
