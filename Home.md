@@ -29,6 +29,7 @@ Please read our [[Code Style Guide|Code-Style-Guide]] before you will start writ
 * [[/service|api-service]]
 * [[/statistic|api-statistic]]
 * [[/studyOrganization|api-studyOrganization]]
+* [[/studyOrganizationDiscipline|api-studyOrganization]]
 * [[/subdivision|api-subdivision]]
 * [[/system|api-system]]
 * [[/vote|api-vote]]
