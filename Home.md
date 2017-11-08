@@ -3,10 +3,11 @@ Welcome to **campus** project wiki!
 
 ## General information
 
-| Description              | URL                                         |
-|--------------------------|---------------------------------------------|
-| Production API endpoint: | https://api.campus.kpi.ua                   |
-| Staging API endpoint:    | https://api-campus-kpi-ua.azurewebsites.net |
+| Description              | URL                                                 |
+|--------------------------|-----------------------------------------------------|
+| Production API endpoint: | https://api.campus.kpi.ua                           |
+| Staging API endpoint:    | https://api-campus-kpi-ua.azurewebsites.net         |
+| Testing API endpoint:    | https://api-campus-kpi-ua.azurewebsites.net/swagger |
 
 ## Technology Stack
 Our technology stack described [[here|Technology-stack]].
