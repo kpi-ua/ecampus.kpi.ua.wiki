@@ -2,6 +2,7 @@
 * Platform - [.NET](https://www.microsoft.com/net/download/framework)
 * Framework - [ASP.NET Web API](https://www.asp.net/web-api)
 * Database - [MySQL 5](https://dev.mysql.com/downloads/mysql/)
+* Documenting APIs - [Swagger API](https://swagger.io/)
 
 #### Libraries:
 * [Ninject](http://www.ninject.org) - open source dependency injector for .NET
